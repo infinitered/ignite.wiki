@@ -1,0 +1,32 @@
+#  :red_car: Roadmap
+## Version 1.0
+* - [x] Best Practices Base App
+* - [x] Working App Generator
+* - [x] Working Component Generator
+* - [x] Working Container Generator
+* - [x] Working Screen Generator
+* - [x] Intro Screens
+  * - [x] API Test Screen
+  * - [x] Theme screen
+  * - [x] Components Style Guide
+  * - [ ] Device info screen
+* - [ ]  Friendly UX for generators 
+
+## Version 1.1
+* - [ ] Generators
+  * - [ ] Feature specific genertors
+    * _e.g._ Gifted form, Realm etc. 
+* - [ ] Working Reducer Generator
+* - [ ] Working Saga Generator
+* - [ ] Left menu item Generator
+
+## Version 2.0
+* - [ ] Pick and choose formulas in Generator
+  * e.g. `Did you want a drawer?`
+  * e.g. `Did you want i18n?`
+* - [ ] Utilize composabilities of generator
+* - [ ] Example app can still be generated with it's own command (not default)
+
+## Version 3.0
+* - [ ] Generated apps can have some supportablity for upgrades
+* - [ ] Upgradable commands
