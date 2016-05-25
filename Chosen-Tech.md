@@ -1,4 +1,4 @@
-## :no_entry_sign: About Standard Compliance
+## :no_entry_sign: JS Standard Compliance
 
 [![js-standard-style](https://cdn.rawgit.com/feross/standard/master/badge.svg)](https://github.com/feross/standard)
 This project adheres to Standard.  Our CI enforces this, so we suggest you enable linting to keep your project compliant during development.
