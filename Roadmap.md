@@ -10,7 +10,8 @@
   * - [x] Theme screen
   * - [x] Components Style Guide
   * - [x] Device info screen
-* - [ ]  Friendly UX for generators 
+* - [x] Friendly UX for generators 
+* - [x] Friendly UI/UX for base app
 
 ## Version 1.1
 * - [ ] Generators
