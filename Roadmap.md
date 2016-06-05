@@ -20,6 +20,7 @@
 * - [ ] Working Reducer Generator
 * - [ ] Working Saga Generator
 * - [ ] Left menu item Generator
+* - [ ] Migrate to React-native-router-flux [issue](https://github.com/infinitered/ignite/issues/142)
 
 ## Version 2.0
 * - [ ] Pick and choose formulas in Generator
