@@ -21,11 +21,16 @@
 * - [ ] Working Saga Generator
 * - [ ] Left menu item Generator
 * - [ ] Migrate to React-native-router-flux [issue](https://github.com/infinitered/ignite/issues/142)
+* - [ ] Map Screen Generator
+* - [x] List Screen Generator
+* - [x] Grid List Screen Generator
 
 ## Version 2.0
+* - [ ] Move ignite-base to Kitchen Sink Example App
 * - [ ] Pick and choose formulas in Generator
   * e.g. `Did you want a drawer?`
   * e.g. `Did you want i18n?`
+  * Base app will be generated fresh from `react-native init`
 * - [ ] Utilize composabilities of generator
 * - [ ] Example app can still be generated with it's own command (not default)
 
