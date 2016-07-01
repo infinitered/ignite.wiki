@@ -21,7 +21,7 @@
 * - [ ] Working Saga Generator
 * - [ ] Left menu item Generator
 * - [ ] Migrate to React-native-router-flux [issue](https://github.com/infinitered/ignite/issues/142)
-* - [ ] Map Screen Generator
+* - [x] Map Screen Generator
 * - [x] List Screen Generator
 * - [x] Grid List Screen Generator
 
