@@ -38,6 +38,8 @@ These are called by the CLI, and result in copying templates and generating code
 
 Templates are kept outside the `src` folder, to follow the correct structure as templates should not be Babel compiled.  All generators are located in their ES6 form, inside the `src` folder.
 
+When published, this code is the source of [generator-react-native-ignite](https://www.npmjs.com/package/generator-react-native-ignite).  The naming of this NPM package (starting with `generator`) is essential to yeoman, and that's why we have chosen to keep it separate from the CLI.
+
 ### 📂 Application Template Base - `ignite-base` Folder
 If you want to advance the default project, this is where you start.  `ignite-base` is a React Native project that comprises all new Ignite projects.  You can run this project, and it should look very similar to any freshly ignited project (that used master).
 
