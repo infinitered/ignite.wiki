@@ -12,14 +12,31 @@ cd ignite
 git remote add upstream git@github.com:infinitered/ignite.git
 ```
 
-## The Ignite Folder Structure
+## Understanding Ignite Structure
 
 #### Ignite is broken into 3 parts:
 * The Application Template Base
 * The CLI wrapper
-* The Generator (Yeoman)
+* The Generator ([Yeoman](http://yeoman.io/generators/))
 
-Each of these 3 parts work together to make Ignite!  2 of these items are [NPM packages](https://docs.npmjs.com/how-npm-works/packages), and 1 is a functioning testable app template.
+Each of these 3 parts work together to make Ignite!  Commands start at the CLI, and then (if needed) get handed off to the Generators, which (if needed) pull resources from the base.  The first 2 of these items are [NPM packages](https://docs.npmjs.com/how-npm-works/packages), and the last is a functioning testable app template.  Though most edits happen to the `ignite-base` template, we'll follow the code to identify the full Ignite process.
+
+### 📂 The Ignite Command Line Interface - `ignite-cli` Folder
+The Ignite CLI is starting point for any Ignite command.  All commands start here, and then get fed through to their designated generators/code.  The Ignite CLI is driven by a library called [commander](https://github.com/tj/commander.js), which ultimately powers the NPM module [react-native-ignite](https://www.npmjs.com/package/generator-react-native-ignite).  
+
+Once a command has been checked for validity, the CLI will then either run the designated generator, OR run the non-generator code (things like update and doctor would fit this category).
+
+To enforce that the CLI and the generators have parity, a `post-install` command has been placed in the `package.json` of the CLI.  This is why Generators should always be deployed before CLI NPM packages.
+![postinstall for generators](http://i.imgur.com/tLjhAQk.png)
+
+The CLI is found in it's ES6 form in the `src` folder.  It is transpiled to ES5 upon `npm publish` or `npm run compile`.
+
+### 📂 The Ignite Generators - `ignite-generator` Folder
+The Ignite generators folder is composed of [Yeoman](http://yeoman.io/generators/) generators.  If you're unfamiliar with the Yeoman lifecycle, you can review it on their website.  Each folder is a specified yeoman command.
+
+These are called by the CLI, and result in copying templates and generating code in the user's project.  It is always possible to call a yeoman generators without the CLI if you are familiar with the `yo` command. 
+
+Templates are kept outside the `src` folder, to follow the correct structure as templates should not be Babel compiled.  All generators are located in their ES6 form, inside the `src` folder.
 
 ### 📂 Application Template Base - `ignite-base` Folder
 If you want to advance the default project, this is where you start.  `ignite-base` is a React Native project that comprises all new Ignite projects.  You can run this project, and it should look very similar to any freshly ignited project (that used master).
@@ -30,7 +47,4 @@ For this reason you may see two files that serve the same purpose, like `package
 
 > When performing a pull-request on `ignite-base` be mindful of running your project on all supported platforms, and passing the `fireDrill.sh` checks.  Tests must also pass.
 
-### 📂 The Ignite CLI - `ignite-cli` Folder
-
-### 📂 The Ignite Generators - `ignite-generator` Folder
 
