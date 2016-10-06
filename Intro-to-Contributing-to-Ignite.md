@@ -3,13 +3,25 @@ Contributing to Ignite helps the community be even better!   We put aside time t
 If you're eager to get started contributing, this is a great place to get reading!
 
 ## Cloning the Repo
+**Note**: Before starting, make sure you are running Node version 5.1 or later. If you install the packages using an older version of Node, you may experience many errors because Node could not properly install the babel-react-native preset.
+
 If you're using [`git-extras`](https://github.com/tj/git-extras) you can simply type: `$ git fork infinitered/ignite`
 
-If you're not using `git-extras`, you can do this manually by clicking the [Fork](https://github.com/infinitered/ignite#fork-destination-box) button on Ignite, and then doing the following:
+If you're not using `git-extras` do the following:
+
+**Step 1:** [Fork](https://github.com/infinitered/ignite#fork-destination-box) this repo.
+
+**Step 2:** Clone your fork to your local dev environment.
 ```shell
 git clone git@github.com:<your_github>/ignite.git
-cd ignite
-git remote add upstream git@github.com:infinitered/ignite.git
+```
+**Step 3:** cd to the cloned repo:
+```shell
+$ cd ignite
+```
+**Step 4:** Add ignite upstream
+```shell 
+$ git remote add upstream git@github.com:infinitered/ignite.git
 ```
 
 ## Understanding Ignite Structure
