@@ -1,5 +1,7 @@
 #  :red_car: Roadmap
-## Version 1.0
+
+##Functioning Boilerplate by Command Line
+### Version 1.0
 * - [x] Best Practices Base App
 * - [x] Working App Generator
 * - [x] Working Component Generator
@@ -13,17 +15,21 @@
 * - [x] Friendly UX for generators 
 * - [x] Friendly UI/UX for base app
 
-## Version 1.1
-* - [ ] Generators
-  * - [ ] Feature specific genertors
-    * _e.g._ Gifted form, Realm etc. 
-* - [ ] Working Reducer Generator
-* - [ ] Working Saga Generator
-* - [ ] Left menu item Generator
-* - [ ] Migrate to React-native-router-flux [issue](https://github.com/infinitered/ignite/issues/142)
+## Functioning code updates, moving towards generators
+### Version 1.x
+* - [ ] Working Redux Generator
+* - [x] Excellent structure testing
+* - [x] Ignite config file
+* - [x] Ignite doctor
+* - [ ] Automated releasing script
+* - [ ] Saga Generator
+* - [ ] Menu Generator
+* - [x] Map Screen Genertor
+* - [x] Migrate to React-native-router-flux [issue](https://github.com/infinitered/ignite/issues/142)
 * - [x] Map Screen Generator
 * - [x] List Screen Generator
 * - [x] Grid List Screen Generator
+* - [ ] Opinionated items moved to generators - not in base app
 
 ## Version 2.0
 * - [ ] Move ignite-base to Kitchen Sink Example App
@@ -33,7 +39,8 @@
   * Base app will be generated fresh from `react-native init`
 * - [ ] Utilize composabilities of generator
 * - [ ] Example app can still be generated with it's own command (not default)
+* - [ ] Testing of permutations of generated items
 
 ## Version 3.0
-* - [ ] Generated apps can have some supportablity for upgrades
+* - [ ] Generated apps can have some supportability for upgrades
 * - [ ] Upgradable commands
