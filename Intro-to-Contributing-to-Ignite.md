@@ -1,3 +1,7 @@
+_PLEASE NOTE: This information is for Ignite 1.x. With the release of Ignite 2.0, this is no longer accurate. Read the CONTRIBUTING.md file in ./.github/ to learn more._
+
+---
+
 Contributing to Ignite helps the community be even better!   We put aside time to assist those in learning and advancing Ignite, because we know how important Open Source support is.
 
 If you're eager to get started contributing, this is a great place to get reading!
@@ -60,5 +64,4 @@ The major difference is that whatever project you create will have a different n
 For this reason you may see two files that serve the same purpose, like `package.json` and `package.json.template`.  `pacakge.json` is there so we can run `ignite-base`, but `package.json.template` is there so that when the file is copied, it has a nice template to read from.  Some CI processes like `fireDrill.sh` enforce the line-to-line equality between project files and their corresponding templates.  This helps us ensure that our generated projects match `ignite-base`.
 
 > When performing a pull-request on `ignite-base` be mindful of running your project on all supported platforms, and passing the `fireDrill.sh` checks.  Tests must also pass.
-
 
